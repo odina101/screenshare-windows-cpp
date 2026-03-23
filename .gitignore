@@ -1,0 +1,13 @@
+build/
+*.exe
+*.user
+*.suo
+.vs/
+CMakeCache.txt
+CMakeFiles/
+cmake_install.cmake
+install_manifest.txt
+configure_out.txt
+configure_err.txt
+build_out.txt
+build_err.txt
